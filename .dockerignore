@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.env
+*.egg-info/
+.DS_Store
+**/.DS_Store
+logs/
+web/node_modules/
+web/.next/
+web/out/
+# ExFAT keeps macOS metadata in AppleDouble sidecars. BuildKit reads their
+# xattrs before ignore rules apply, and that read fails with EPERM.
+._*
+**/._*

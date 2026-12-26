@@ -1,0 +1,61 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f154678372-960.jpg",
+   "files": [
+    "photo-f154678372-500.jpg",
+    "photo-f154678372-960.jpg"
+   ],
+   "id": "f154678372",
+   "alt": "Football stadium early 1980s",
+   "by": "Digitura",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_stadium_early_1980s.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f151495339-960.jpg",
+   "files": [
+    "photo-f151495339-500.jpg",
+    "photo-f151495339-960.jpg"
+   ],
+   "id": "f151495339",
+   "alt": "Scudamore Field at NKU Soccer Stadium 2024",
+   "by": "Kithira",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Scudamore_Field_at_NKU_Soccer_Stadium_2024.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f196302934-960.jpg",
+   "files": [
+    "photo-f196302934-500.jpg",
+    "photo-f196302934-960.jpg"
+   ],
+   "id": "f196302934",
+   "alt": "Regal Stadium 3 18 23",
+   "by": "Davidellias",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Regal_Stadium_3_18_23.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f141327915-960.jpg",
+   "files": [
+    "photo-f141327915-500.jpg",
+    "photo-f141327915-960.jpg"
+   ],
+   "id": "f141327915",
+   "alt": "Kashima Soccer Stadium Interior View",
+   "by": "KENNPEZU",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Kashima_Soccer_Stadium_Interior_View.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
