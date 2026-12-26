@@ -5,6 +5,8 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .env
+.env.*
+!.env.example
 *.egg-info/
 dist/
 build/
@@ -16,4 +18,9 @@ web/.next/
 web/out/
 spec.md
 DESIGN.md
+.taste-skill/
+web/assets/
+web/AGENTS.md
+
+
 
